@@ -59,7 +59,7 @@ const testimonials = [
           <BackgroundBeamsWithCollision className="bg-black">
             <div className="relative z-20 px-6 max-w-4xl mx-auto text-center">
               <h2 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
-                Chat without limits
+                YO SHRIHITA GARU
               </h2>
 
               <div className="mt-4 text-xl sm:text-2xl md:text-3xl font-semibold text-white/90">

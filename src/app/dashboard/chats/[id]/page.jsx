@@ -15,7 +15,7 @@ import {
   HoverCard,
   HoverCardContent,
   HoverCardTrigger,
-} from "@/components/ui/hover-card"
+} from "@/Components/ui/hover-card"
 
 function page({ params }) {
   const { id } = React.use(params)
